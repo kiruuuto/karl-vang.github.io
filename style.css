@@ -12,7 +12,6 @@ body {
     padding-top: 1.7%;
     padding-left: 15%;
     padding-right: 15%;
-    background-image: url("images/bg.png");
 }
 
 body::before {
